@@ -147,12 +147,3 @@ ALTER TABLE <table_name> ADD PRIMARY KEY (<col_name>); -- Adding Constraints
 ALTER TABLE <table_name> DROP PRIMARY KEY [CASCADE];
 ```
 
----
-# Permanent Notes
-- -> [[SQL Creating & Inserting & Dropping Table]]
-- -> [[SQL ALTER Query]]
-- -> [[SQL Viewing Table Structure]]
-- -> [[SQL Constraints]]
-- -> [[Applying Foreign Key in SQL]]
-- -> [[Column & Table Level Constraints]]
-- -> [[Type of Constraints]]

@@ -57,9 +57,3 @@ query = "<Query using INSERT or UPDATE>"
 cursor.execute(query)
 connection.commit()
 ```
-
----
-# Permanent Notes
-- -> [[Python + MySQL]]
-- -> [[Fetching SQL DB in Python]]
-- -> [[Manipulate SQL DB in Python]]

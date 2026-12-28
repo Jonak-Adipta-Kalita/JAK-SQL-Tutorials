@@ -59,10 +59,3 @@ SELECT <col1>, <col2> FROM <table1>, <table2> WHERE <Equality Condition + Other 
 
 SELECT * FROM <table1> NATURAL JOIN <table2>; -- MySQL Specific
 ```
-
----
-# Permanent Notes
-- -> [[SQL Table Joins]]
-- -> [[SQL Cross Join]]
-- -> [[SQL Equi Join]]
-- -> [[SQL Natural Join]]
